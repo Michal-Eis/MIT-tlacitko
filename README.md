@@ -1,4 +1,4 @@
-# Tlačítko pčepíná svit LED
+# Tlačítko přepíná svit LED
 
 ## Účel/Zadání/Funkce
 
