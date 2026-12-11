@@ -18,3 +18,11 @@ Program po spuštění nastaví hodinový kmitočet mikrokontroléru STM8S208RB 
 Na tomto projektu jsem si prakticky vyzkoušel práci se vstupy a výstupy na vývojové desce STM8 Nucleo a pochopil jsem, jak v jazyce C naprogramovat reakci na hranu tlačítka bez blokování běhu programu. Došlo mi, proč nestačí jen jednoduše číst stav pinu, ale je potřeba hlídat změnu mezi předchozím a aktuálním průchodem a zároveň řešit ošetření zákmitů pomocí časovače `milis()`.Největší výzvou pro mě bylo správně nastavit a propojit celý projekt s GitHubem, zorientovat se ve struktuře repozitáře a dotáhnout dokumentaci včetně schématu a videa.
 
 ## Ukázka funkčnosti 
+
+
+https://github.com/user-attachments/assets/97c87de3-9235-41fd-874f-0dac46c6498f
+
+
+
+
+
